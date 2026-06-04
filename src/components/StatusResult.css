@@ -1,0 +1,40 @@
+.status {
+  margin-top: 20px;
+}
+
+.box {
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 15px;
+  text-align: center;
+}
+
+.safe {
+  background-color: #e6f9ec;
+  border: 1px solid #28a745;
+  color: #28a745;
+}
+
+.danger {
+  background-color: #ffe6e6;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+}
+
+.status-clean {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.status-blink {
+  color: #dc3545;
+  font-weight: bold;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.3; }
+  100% { opacity: 1; }
+}
