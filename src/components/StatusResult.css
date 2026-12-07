@@ -22,6 +22,26 @@
   color: #dc3545;
 }
 
+/* "Unable to Verify" / "Invalid Phone Number" — same colours as index.php. */
+.warning {
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #856404;
+}
+
+.checked-phone {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: normal;
+  color: #333;
+}
+
+.detail {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: normal;
+}
+
 .status-clean {
   color: #28a745;
   font-weight: bold;
